@@ -13,8 +13,6 @@ import {
 const footerLinks = {
   organization: [
     { label: "About Us", href: "/about" },
-    { label: "Founder's Note", href: "/founder-note" },
-    { label: "Our Impact", href: "/impact" },
     { label: "Gallery", href: "/gallery" },
     { label: "Blog", href: "/blog" },
   ],

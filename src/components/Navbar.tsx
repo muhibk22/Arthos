@@ -5,24 +5,11 @@ import { useState } from "react";
 import { Menu, X, Heart, ChevronDown } from "lucide-react";
 
 const navLinks = [
-  {
-    label: "About",
-    href: "/about",
-    children: [
-      { label: "About Us", href: "/about" },
-      { label: "Founder's Note", href: "/founder-note" },
-      { label: "Our Impact", href: "/impact" },
-    ],
-  },
-  {
-    label: "Get Involved",
-    href: "#",
-    children: [
-      { label: "Volunteer", href: "/volunteer" },
-      { label: "Blood Donation", href: "/blood-donation" },
-      { label: "Book Donation", href: "/book-donation" },
-    ],
-  },
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+  { label: "Volunteer", href: "/volunteer" },
+  { label: "Blood Donation", href: "/blood-donation" },
+  { label: "Book Donation", href: "/book-donation" },
   { label: "Gallery", href: "/gallery" },
   { label: "Blog", href: "/blog" },
 ];
