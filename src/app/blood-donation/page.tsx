@@ -85,7 +85,7 @@ export default function BloodDonationPage() {
     <div className="flex flex-col lg:flex-row min-h-[calc(100vh-80px)]">
       
       {/* Right Side: Information (Primary Background) */}
-      <div className="w-full lg:w-1/2 bg-[#1F6F3D] order-1 lg:order-2 flex items-center lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-20">
+      <div className="w-full lg:w-1/2 bg-[#1F6F3D] order-1 lg:order-2 flex items-start lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-24">
         <div className="w-full max-w-xl">
           <span className="inline-block text-sm font-semibold text-[#E8D3A5] uppercase tracking-widest mb-3 opacity-90">
             Blood Donation
@@ -122,12 +122,9 @@ export default function BloodDonationPage() {
 
 
       {/* Left Side: Form (Beige Background with Texture) */}
-      <div className="w-full lg:w-1/2 bg-[#E8D3A5] relative order-2 lg:order-1 flex items-center lg:justify-end p-8 sm:p-12 lg:p-16 xl:p-20">
-        {/* Subtle Noise Texture */}
-        <div 
-          className="absolute inset-0 opacity-[0.04] pointer-events-none" 
-          style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E\")" }}
-        />
+      <div className="w-full lg:w-1/2 bg-[#E8D3A5] relative order-2 lg:order-1 flex items-start lg:justify-end p-8 sm:p-12 lg:p-16 xl:p-24">
+        {/* Subtle Noise Texture - Increased visibility */}
+        <div className="absolute inset-0 opacity-[0.08] pointer-events-none bg-noise" />
         <div className="w-full max-w-xl relative z-10">
             {status === "success" ? (
               <div className="text-center">
@@ -143,10 +140,10 @@ export default function BloodDonationPage() {
             ) : (
               <form
                 onSubmit={handleSubmit}
-                className="space-y-6"
+                className="space-y-4"
               >
-                <h2 className="text-3xl font-bold text-[#1F6F3D] mb-8" style={{ fontFamily: "Outfit, sans-serif" }}>Registration Form</h2>
-                <div className="grid sm:grid-cols-2 gap-6">
+                <h2 className="text-3xl font-bold text-[#1F6F3D] mb-6" style={{ fontFamily: "Outfit, sans-serif" }}>Registration Form</h2>
+                <div className="grid sm:grid-cols-2 gap-4">
                   <FormInput id="name" name="name" label="Full Name" placeholder="Your full name" value={form.name} onChange={handleChange} error={errors.name} required icon={User} />
                   <FormInput id="email" name="email" label="Email Address" type="email" placeholder="you@example.com" value={form.email} onChange={handleChange} error={errors.email} required icon={Mail} />
                 </div>
@@ -173,6 +170,5 @@ export default function BloodDonationPage() {
           </div>
         </div>
       </div>
-    </div>
   );
 }

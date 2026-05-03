@@ -77,7 +77,7 @@ export default function DonatePage() {
     <div className="flex flex-col lg:flex-row min-h-[calc(100vh-80px)]">
       
       {/* Right Side: Information (Primary Background) */}
-      <div className="w-full lg:w-1/2 bg-[#1F6F3D] order-1 lg:order-2 flex items-center lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-20">
+      <div className="w-full lg:w-1/2 bg-[#1F6F3D] order-1 lg:order-2 flex items-start lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-24">
         <div className="w-full max-w-xl">
           <span className="inline-block text-sm font-semibold text-[#E8D3A5] uppercase tracking-widest mb-3 opacity-90">
             Fund Us
@@ -95,7 +95,7 @@ export default function DonatePage() {
             <div className="space-y-8">
               {[
                 { title: "Transparent Impact", desc: "100% of your donation directly supports our on-ground community programs." },
-                { title: "Tax Deductible", desc: "All donations to ARTHO'S are eligible for tax deductions under government regulations." },
+                { title: "Tax Deductible", desc: "All donations to ARTHO&apos;S are eligible for tax deductions under government regulations." },
                 { title: "Regular Updates", desc: "We'll keep you informed about exactly how your contribution is making a difference." }
               ].map((item, i) => (
                 <div key={i} className="flex gap-5">
@@ -114,12 +114,9 @@ export default function DonatePage() {
 
 
       {/* Left Side: Form (Beige Background with Texture) */}
-      <div className="w-full lg:w-1/2 bg-[#E8D3A5] relative order-2 lg:order-1 flex items-center lg:justify-end p-8 sm:p-12 lg:p-16 xl:p-20">
-        {/* Subtle Noise Texture */}
-        <div 
-          className="absolute inset-0 opacity-[0.04] pointer-events-none" 
-          style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E\")" }}
-        />
+      <div className="w-full lg:w-1/2 bg-[#E8D3A5] relative order-2 lg:order-1 flex items-start lg:justify-end p-8 sm:p-12 lg:p-16 xl:p-24">
+        {/* Subtle Noise Texture - Increased visibility */}
+        <div className="absolute inset-0 opacity-[0.08] pointer-events-none bg-noise" />
         <div className="w-full max-w-xl relative z-10">
             {status === "success" ? (
               <div className="text-center">
@@ -131,8 +128,8 @@ export default function DonatePage() {
                 <Button variant="primary" size="lg" onClick={() => setStatus("idle")}>Donate Again</Button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <h2 className="text-3xl font-bold text-[#1F6F3D] mb-8" style={{ fontFamily: "Outfit, sans-serif" }}>Donation Details</h2>
+              <form onSubmit={handleSubmit} className="space-y-4">
+                <h2 className="text-3xl font-bold text-[#1F6F3D] mb-6" style={{ fontFamily: "Outfit, sans-serif" }}>Donation Details</h2>
                 {/* Quick amount selection */}
                 <div>
                   <label className="text-sm font-medium text-gray-700 block mb-3">
@@ -159,7 +156,7 @@ export default function DonatePage() {
 
                 <FormInput id="purpose" name="purpose" label="Donation Purpose" type="select" value={form.purpose} onChange={handleChange} error={errors.purpose} required options={purposeOptions} icon={Heart} />
 
-                <div className="grid sm:grid-cols-2 gap-6">
+                <div className="grid sm:grid-cols-2 gap-4">
                   <FormInput id="donorName" name="donorName" label="Your Name" placeholder="Full name" value={form.donorName} onChange={handleChange} error={errors.donorName} required icon={User} />
                   <FormInput id="email" name="email" label="Email Address" type="email" placeholder="you@example.com" value={form.email} onChange={handleChange} error={errors.email} required icon={Mail} />
                 </div>
@@ -178,6 +175,5 @@ export default function DonatePage() {
           </div>
         </div>
       </div>
-    </div>
   );
 }

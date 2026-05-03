@@ -74,12 +74,9 @@ export default function BookDonationPage() {
     <div className="flex flex-col lg:flex-row min-h-[calc(100vh-80px)]">
       
       {/* Left Side: Form (Beige Background with Texture) */}
-      <div className="w-full lg:w-1/2 bg-[#E8D3A5] relative order-2 lg:order-1 flex items-center lg:justify-end p-8 sm:p-12 lg:p-16 xl:p-20">
-        {/* Subtle Noise Texture */}
-        <div 
-          className="absolute inset-0 opacity-[0.04] pointer-events-none" 
-          style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E\")" }}
-        />
+      <div className="w-full lg:w-1/2 bg-[#E8D3A5] relative order-2 lg:order-1 flex items-start lg:justify-end p-8 sm:p-12 lg:p-16 xl:p-24">
+        {/* Subtle Noise Texture - Increased visibility */}
+        <div className="absolute inset-0 opacity-[0.08] pointer-events-none bg-noise" />
         
         <div className="w-full max-w-xl relative z-10">
           {status === "success" ? (
@@ -92,9 +89,9 @@ export default function BookDonationPage() {
               <Button variant="primary" size="lg" onClick={() => setStatus("idle")}>Submit Another</Button>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="space-y-6">
-              <h2 className="text-3xl font-bold text-[#1F6F3D] mb-8" style={{ fontFamily: "Outfit, sans-serif" }}>Donation Form</h2>
-              <div className="grid sm:grid-cols-2 gap-6">
+            <form onSubmit={handleSubmit} className="space-y-4">
+              <h2 className="text-3xl font-bold text-[#1F6F3D] mb-6" style={{ fontFamily: "Outfit, sans-serif" }}>Donation Form</h2>
+              <div className="grid sm:grid-cols-2 gap-4">
                 <FormInput id="donorName" name="donorName" label="Your Name" placeholder="Full name" value={form.donorName} onChange={handleChange} error={errors.donorName} required icon={User} />
                 <FormInput id="email" name="email" label="Email Address" type="email" placeholder="you@example.com" value={form.email} onChange={handleChange} error={errors.email} required icon={Mail} />
               </div>
@@ -102,7 +99,7 @@ export default function BookDonationPage() {
                 <FormInput id="phone" name="phone" label="Phone Number" type="tel" placeholder="+92 3XX-XXXXXXX" value={form.phone} onChange={handleChange} error={errors.phone} required icon={Phone} />
                 <FormInput id="address" name="address" label="Address" placeholder="City and district" value={form.address} onChange={handleChange} error={errors.address} required icon={MapPin} />
               </div>
-              <div className="grid sm:grid-cols-2 gap-6">
+              <div className="grid sm:grid-cols-2 gap-4">
                 <FormInput id="quantity" name="quantity" label="Quantity" type="number" value={form.quantity} onChange={handleChange} min={1} />
                 <FormInput id="condition" name="condition" label="Book Condition" type="select" value={form.condition} onChange={handleChange} error={errors.condition} required options={[{ value: "new", label: "New" }, { value: "good", label: "Good" }, { value: "fair", label: "Fair" }]} />
               </div>
@@ -124,7 +121,7 @@ export default function BookDonationPage() {
       </div>
 
       {/* Right Side: Information (Primary Background) */}
-      <div className="w-full lg:w-1/2 bg-[#1F6F3D] order-1 lg:order-2 flex items-center lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-20">
+      <div className="w-full lg:w-1/2 bg-[#1F6F3D] order-1 lg:order-2 flex items-start lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-24">
         <div className="w-full max-w-xl">
           <span className="inline-block text-sm font-semibold text-[#E8D3A5] uppercase tracking-widest mb-3 opacity-90">
             Book Donation
