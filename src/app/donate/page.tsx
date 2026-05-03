@@ -111,7 +111,7 @@ export default function DonatePage() {
             </div>
           </div>
         </div>
-      </div>
+
 
       {/* Left Side: Form (Beige Background with Texture) */}
       <div className="w-full lg:w-1/2 bg-[#E8D3A5] relative order-2 lg:order-1 flex items-center lg:justify-end p-8 sm:p-12 lg:p-16 xl:p-20">
