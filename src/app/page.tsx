@@ -16,7 +16,7 @@ import Card from "@/components/Card";
 export const metadata: Metadata = {
   title: "ARTHO'S Humanitarian Society | Hope. Action. Change.",
   description:
-    "Join ARTHO'S in creating positive change through volunteering, blood donation, book drives, and community development programs across Bangladesh.",
+    "Join ARTHO'S in creating positive change through volunteering, blood donation, book drives, and community development programs across Pakistan.",
 };
 
 const stats = [
@@ -38,7 +38,7 @@ const programs = [
   {
     title: "Blood Donation Drive",
     description:
-      "Register as a blood donor and be the lifeline for those in critical need across Bangladesh.",
+      "Register as a blood donor and be the lifeline for those in critical need across Pakistan.",
     icon: Droplets,
     href: "/blood-donation",
     badge: "Save Lives",
@@ -88,7 +88,7 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center overflow-hidden">
+      <section className="relative min-h-[90vh] lg:min-h-screen flex items-center overflow-hidden pt-24 pb-40 lg:pt-32 lg:pb-48">
         <div className="absolute inset-0 gradient-primary opacity-95" />
         <div
           className="absolute inset-0 opacity-10"
@@ -97,36 +97,34 @@ export default function HomePage() {
           }}
         />
 
-        <div className="relative container-arthos py-20 text-white">
-          <div className="max-w-3xl">
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 backdrop-blur-sm text-sm font-medium mb-6 border border-white/20">
+        <div className="relative container-arthos text-white">
+          <div className="max-w-4xl mx-auto text-center flex flex-col items-center">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 backdrop-blur-sm text-sm font-medium mb-8 border border-white/20">
               <Heart size={14} />
-              Serving Bangladesh Since 2018
+              Serving Pakistan Since 2018
             </span>
 
             <h1
-              className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6"
+              className="text-4xl sm:text-5xl lg:text-7xl font-bold leading-tight mb-8"
               style={{ fontFamily: "Outfit, sans-serif" }}
             >
               Together We Build a{" "}
               <span className="text-[#E8D3A5]">Better Tomorrow</span>
             </h1>
 
-            <p className="text-lg sm:text-xl text-white/80 mb-8 max-w-2xl leading-relaxed">
-              ARTHO&apos;S Humanitarian Society empowers communities through
-              education, health initiatives, blood donation drives, and
-              compassionate volunteerism across Bangladesh.
+            <p className="text-lg sm:text-xl text-white/90 mb-10 max-w-3xl leading-relaxed">
+              <strong>ARTHO&apos;S</strong> stands for <strong>Always Ready To Help Others</strong>. It aims to help socially deprived people of Pakistan through education, health initiatives, blood donation drives, and compassionate volunteerism.
             </p>
 
-            <div className="flex flex-wrap gap-4">
-              <Button href="/donate" size="lg" variant="secondary">
+            <div className="flex flex-wrap justify-center gap-4">
+              <Button href="/donate" size="lg" variant="secondary" className="px-8">
                 Donate Now
               </Button>
               <Button
                 href="/volunteer"
                 size="lg"
                 variant="outline"
-                className="border-white text-white hover:bg-white hover:text-[#1F6F3D]"
+                className="border-white text-white hover:bg-white hover:text-[#1F6F3D] px-8"
               >
                 Become a Volunteer
               </Button>
@@ -168,7 +166,7 @@ export default function HomePage() {
             </h2>
             <p className="mt-4 text-gray-500 max-w-xl mx-auto">
               From volunteering to financial support, every contribution shapes a
-              stronger, more caring Bangladesh.
+              stronger, more caring Pakistan.
             </p>
           </div>
 

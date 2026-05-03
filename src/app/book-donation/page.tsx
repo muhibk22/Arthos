@@ -93,7 +93,7 @@ export default function BookDonationPage() {
               Donate Books, Empower Minds
             </h1>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-              Share the gift of knowledge. Your books will find a new home where they&apos;ll make the greatest difference. Help us build libraries and provide educational resources to underprivileged communities across Bangladesh.
+              Share the gift of knowledge. Your books will find a new home where they&apos;ll make the greatest difference. Help us build libraries and provide educational resources to underprivileged communities across Pakistan.
             </p>
             
             <div className="space-y-6 mb-10 lg:mb-0">
@@ -133,7 +133,7 @@ export default function BookDonationPage() {
                   <FormInput id="email" name="email" label="Email Address" type="email" placeholder="you@example.com" value={form.email} onChange={handleChange} error={errors.email} required icon={Mail} />
                 </div>
                 <div className="grid sm:grid-cols-2 gap-6">
-                  <FormInput id="phone" name="phone" label="Phone Number" type="tel" placeholder="+880 1X-XXXX-XXXX" value={form.phone} onChange={handleChange} error={errors.phone} required icon={Phone} />
+                  <FormInput id="phone" name="phone" label="Phone Number" type="tel" placeholder="+92 3XX-XXXXXXX" value={form.phone} onChange={handleChange} error={errors.phone} required icon={Phone} />
                   <FormInput id="address" name="address" label="Address" placeholder="City and district" value={form.address} onChange={handleChange} error={errors.address} required icon={MapPin} />
                 </div>
                 <div className="grid sm:grid-cols-2 gap-6">

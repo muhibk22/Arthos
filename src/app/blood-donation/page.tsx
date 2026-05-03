@@ -143,7 +143,7 @@ export default function BloodDonationPage() {
                   <FormInput id="email" name="email" label="Email Address" type="email" placeholder="you@example.com" value={form.email} onChange={handleChange} error={errors.email} required icon={Mail} />
                 </div>
                 <div className="grid sm:grid-cols-2 gap-6">
-                  <FormInput id="phone" name="phone" label="Phone Number" type="tel" placeholder="+880 1X-XXXX-XXXX" value={form.phone} onChange={handleChange} error={errors.phone} required icon={Phone} />
+                  <FormInput id="phone" name="phone" label="Phone Number" type="tel" placeholder="+92 3XX-XXXXXXX" value={form.phone} onChange={handleChange} error={errors.phone} required icon={Phone} />
                   <FormInput id="age" name="age" label="Age" type="number" placeholder="Your age" value={form.age} onChange={handleChange} error={errors.age} required min={18} max={65} />
                 </div>
                 <div className="grid sm:grid-cols-2 gap-6">

@@ -86,7 +86,7 @@ export default function VolunteerPage() {
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
               Your time and skills can bring hope to those who need it most. 
               By joining ARTHO&apos;S, you become part of a dedicated community 
-              committed to driving real change across Bangladesh.
+              committed to driving real change across Pakistan.
             </p>
             
             <div className="space-y-6 mb-10 lg:mb-0">
@@ -157,18 +157,18 @@ export default function VolunteerPage() {
                 </div>
 
                 <div className="grid sm:grid-cols-2 gap-6">
-                  <FormInput
-                    id="phone"
-                    name="phone"
-                    label="Phone Number"
-                    type="tel"
-                    placeholder="+880 1X-XXXX-XXXX"
-                    value={form.phone}
-                    onChange={handleChange}
-                    error={errors.phone}
-                    required
-                    icon={Phone}
-                  />
+                    <FormInput
+                      id="phone"
+                      name="phone"
+                      label="Phone Number"
+                      type="tel"
+                      placeholder="+92 3XX-XXXXXXX"
+                      value={form.phone}
+                      onChange={handleChange}
+                      error={errors.phone}
+                      required
+                      icon={Phone}
+                    />
                   <FormInput
                     id="age"
                     name="age"

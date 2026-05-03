@@ -90,7 +90,7 @@ export default function DonatePage() {
               Make a Meaningful Donation
             </h1>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-              Your contribution directly funds life-changing programs. Every taka counts. Join us in building a stronger, healthier, and more educated Bangladesh through your generous support.
+              Your contribution directly funds life-changing programs. Every rupee counts. Join us in building a stronger, healthier, and more educated Pakistan through your generous support.
             </p>
             
             <div className="space-y-6 mb-10 lg:mb-0">
@@ -128,7 +128,7 @@ export default function DonatePage() {
                 {/* Quick amount selection */}
                 <div>
                   <label className="text-sm font-medium text-gray-700 block mb-3">
-                    Select Amount (BDT) <span className="text-red-500">*</span>
+                    Select Amount (PKR) <span className="text-red-500">*</span>
                   </label>
                   <div className="grid grid-cols-4 gap-3 mb-4">
                     {suggestedAmounts.map((amt) => (
@@ -142,11 +142,11 @@ export default function DonatePage() {
                             : "border-gray-200 text-gray-600 hover:border-[#1F6F3D]/50 hover:text-[#1F6F3D]"
                         }`}
                       >
-                        ৳{amt.toLocaleString()}
+                        ₨{amt.toLocaleString()}
                       </button>
                     ))}
                   </div>
-                  <FormInput id="amount" name="amount" label="Or enter custom amount" type="number" placeholder="Enter amount in BDT" value={form.amount} onChange={handleChange} error={errors.amount} min={1} />
+                  <FormInput id="amount" name="amount" label="Or enter custom amount" type="number" placeholder="Enter amount in PKR" value={form.amount} onChange={handleChange} error={errors.amount} min={1} />
                 </div>
 
                 <FormInput id="purpose" name="purpose" label="Donation Purpose" type="select" value={form.purpose} onChange={handleChange} error={errors.purpose} required options={purposeOptions} icon={Heart} />
@@ -156,7 +156,7 @@ export default function DonatePage() {
                   <FormInput id="email" name="email" label="Email Address" type="email" placeholder="you@example.com" value={form.email} onChange={handleChange} error={errors.email} required icon={Mail} />
                 </div>
 
-                <FormInput id="phone" name="phone" label="Phone Number" type="tel" placeholder="+880 1X-XXXX-XXXX" value={form.phone} onChange={handleChange} error={errors.phone} required icon={Phone} />
+                <FormInput id="phone" name="phone" label="Phone Number" type="tel" placeholder="+92 3XX-XXXXXXX" value={form.phone} onChange={handleChange} error={errors.phone} required icon={Phone} />
                 <FormInput id="message" name="message" label="Message (optional)" type="textarea" placeholder="A note of encouragement or dedication..." value={form.message} onChange={handleChange} rows={3} />
 
                 {status === "error" && message && (
