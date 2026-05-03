@@ -121,7 +121,7 @@ export default function HomePage() {
 
               <div className="flex flex-wrap gap-4 mb-4 lg:mb-0">
                 <Button href="/donate" size="lg" variant="secondary" className="px-8">
-                  Donate Now
+                  Fund Us
                 </Button>
                 <Button
                   href="/volunteer"
