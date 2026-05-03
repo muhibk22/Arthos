@@ -464,6 +464,47 @@ All application code resides inside the `src` directory.
   /styles
     globals.css
 ```
+---
+## 10. Design System
+Color Palette
 
+Primary:
+
+#1F6F3D   // primary (main green)
+#14532D   // primaryDark (hover / emphasis)
+
+Secondary:
+
+#E8D3A5   // secondary (beige background)
+#C9A86A   // accent (borders / subtle contrast)
+
+Neutral:
+
+#FFFFFF   // white
+#1A1A1A   // dark text
+Tailwind Configuration
+
+Add to tailwind.config.js:
+
+theme: {
+  extend: {
+    colors: {
+      primary: "#1F6F3D",
+      primaryDark: "#14532D",
+      secondary: "#E8D3A5",
+      accent: "#C9A86A",
+      light: "#FFFFFF",
+      dark: "#1A1A1A",
+    },
+  },
+},
+
+### Usage Guidelines
+Background: secondary or white
+Headings: primary
+Body text: dark
+Buttons:
+Primary: primary → hover primaryDark
+Secondary: outline primary
 
 ---
