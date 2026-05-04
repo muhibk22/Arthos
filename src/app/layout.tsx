@@ -48,6 +48,8 @@ export const metadata: Metadata = {
   },
 };
 
+import { Toaster } from "react-hot-toast";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -56,6 +58,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${outfit.variable}`}>
       <body className="flex flex-col min-h-screen antialiased">
+        <Toaster position="top-right" />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
