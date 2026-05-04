@@ -77,8 +77,13 @@ export default function DonatePage() {
     <div className="flex flex-col lg:flex-row min-h-[calc(100vh-80px)]">
       
       {/* Right Side: Information (Primary Background) */}
-      <div className="w-full lg:w-1/2 bg-[#1F6F3D] order-1 lg:order-2 flex items-start lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-24">
-        <div className="w-full max-w-xl">
+      <div className="w-full lg:w-1/2 relative order-1 lg:order-2 flex items-start lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-24 overflow-hidden">
+        <div className="absolute inset-0 bg-[#1F6F3D]/90 z-0" />
+        <div 
+          className="absolute inset-0 bg-cover bg-center -z-10"
+          style={{ backgroundImage: `url('/images/solar installment/529795874_18496602295067653_8819664083452530924_n.jpg')` }}
+        />
+        <div className="w-full max-w-xl relative z-10 text-white">
           <span className="inline-block text-sm font-semibold text-[#E8D3A5] uppercase tracking-widest mb-3 opacity-90">
             Fund Us
           </span>

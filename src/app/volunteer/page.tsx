@@ -71,8 +71,13 @@ export default function VolunteerPage() {
     <div className="flex flex-col lg:flex-row min-h-[calc(100vh-80px)]">
       
       {/* Right Side: Information (Primary Background) */}
-      <div className="w-full lg:w-1/2 bg-[#1F6F3D] order-1 lg:order-2 flex items-start lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-24">
-        <div className="w-full max-w-xl">
+      <div className="w-full lg:w-1/2 relative order-1 lg:order-2 flex items-start lg:justify-start p-8 sm:p-12 lg:p-16 xl:p-24 overflow-hidden">
+        <div className="absolute inset-0 bg-[#1F6F3D]/90 z-0" />
+        <div 
+          className="absolute inset-0 bg-cover bg-center -z-10"
+          style={{ backgroundImage: `url('/images/orphanage visit/482212540_1037125308447101_6701605120826043690_n.jpg')` }}
+        />
+        <div className="w-full max-w-xl relative z-10 text-white">
           <span className="inline-block text-sm font-semibold text-[#E8D3A5] uppercase tracking-widest mb-3 opacity-90">
             Volunteer
           </span>
