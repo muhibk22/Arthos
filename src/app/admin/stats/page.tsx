@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { auth } from "@/lib/auth";
 import { BarChart3 } from "lucide-react";
+import StatsManager from "./StatsManager";
 
 export const metadata: Metadata = { title: "Manage Stats | Admin" };
 
@@ -18,7 +19,7 @@ export default async function AdminStatsPage() {
             Manage Impact Stats
           </h1>
         </div>
-        <p className="text-gray-500">Update the impact numbers displayed on the Impact and Home pages.</p>
+        <StatsManager />
       </div>
     </div>
   );

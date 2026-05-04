@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { auth } from "@/lib/auth";
 import { ClipboardList } from "lucide-react";
+import RegistrationsViewer from "./RegistrationsViewer";
 
 export const metadata: Metadata = { title: "View Registrations | Admin" };
 
@@ -18,9 +19,7 @@ export default async function AdminRegistrationsPage() {
             Registrations
           </h1>
         </div>
-        <p className="text-gray-500">
-          View all volunteer, blood donor, and book donation registrations from this panel.
-        </p>
+        <RegistrationsViewer />
       </div>
     </div>
   );
