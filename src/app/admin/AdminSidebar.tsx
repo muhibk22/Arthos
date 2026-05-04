@@ -4,8 +4,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   LayoutDashboard,
-  BarChart3,
-  ClipboardList,
+  Users,
+  Droplets,
+  BookOpen,
   LogOut,
   Heart,
 } from "lucide-react";
@@ -13,8 +14,9 @@ import { signOut } from "next-auth/react";
 
 const sidebarLinks = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/admin/stats", label: "Stats", icon: BarChart3 },
-  { href: "/admin/registrations", label: "Registrations", icon: ClipboardList },
+  { href: "/admin/volunteers", label: "Volunteers", icon: Users },
+  { href: "/admin/blood-donors", label: "Blood Donors", icon: Droplets },
+  { href: "/admin/book-donations", label: "Book Donations", icon: BookOpen },
 ];
 
 export default function AdminSidebar() {

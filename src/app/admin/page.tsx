@@ -7,7 +7,6 @@ import {
   BookOpen,
   Image as ImageIcon,
   BarChart3,
-  ClipboardList,
   Heart,
   Droplets,
 } from "lucide-react";
@@ -20,8 +19,9 @@ export const metadata: Metadata = {
 const adminLinks = [
   { href: "/admin/blogs", label: "Manage Blogs", icon: BookOpen, color: "#1F6F3D" },
   { href: "/admin/gallery", label: "Manage Gallery", icon: ImageIcon, color: "#C9A86A" },
-  { href: "/admin/stats", label: "Manage Stats", icon: BarChart3, color: "#0891B2" },
-  { href: "/admin/registrations", label: "View Registrations", icon: ClipboardList, color: "#7C3AED" },
+  { href: "/admin/volunteers", label: "Volunteers", icon: Users, color: "#7C3AED" },
+  { href: "/admin/blood-donors", label: "Blood Donors", icon: Droplets, color: "#EF4444" },
+  { href: "/admin/book-donations", label: "Book Donations", icon: BookOpen, color: "#3B82F6" },
 ];
 
 export default async function DashboardPage() {
