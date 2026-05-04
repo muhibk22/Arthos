@@ -12,7 +12,7 @@ const navLinks = [
   { label: "Donate Blood", href: "/blood-donation" },
   { label: "Donate Books", href: "/book-donation" },
   { label: "Gallery", href: "/gallery" },
-  { label: "Blog", href: "/blog" },
+  { label: "Blog", href: "/blogs" },
 ];
 
 export default function Navbar() {
@@ -129,9 +129,8 @@ export default function Navbar() {
                     {link.label}
                     <ChevronDown
                       size={14}
-                      className={`transition-transform ${
-                        openDropdown === link.label ? "rotate-180" : ""
-                      }`}
+                      className={`transition-transform ${openDropdown === link.label ? "rotate-180" : ""
+                        }`}
                     />
                   </button>
                   {openDropdown === link.label && (
