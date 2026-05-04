@@ -46,6 +46,10 @@ export const metadata: Metadata = {
     description:
       "Making a positive impact through education, health, and community service in Pakistan.",
   },
+  icons: {
+    icon: "/images/logo.png",
+    apple: "/images/logo.png",
+  },
 };
 
 import { Toaster } from "react-hot-toast";
